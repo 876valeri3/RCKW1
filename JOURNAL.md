@@ -3,10 +3,11 @@ title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
 description: "A 7-segemnt digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
 created_at: "2026-03-20"
-total_time: "9h 30m"
+total_time: "15h 30m"
 ---
 
 # December 16, 2026: Deciding how the watch works
+<!-- fabricate:entry 6634 -->
 
 I love watches, and though the hobby of collecting them has yet to reach me, I still do enjoy owning watches. With that considered, I decided to make my own watch inspired by the Metro 2033 limited edition watch. I liked the used of individual 7 segment displays for clock and though it limits other features such as letters, I do like the simplicity of the watch. 
 
@@ -17,12 +18,12 @@ There isn't alot of information on the watch so I wanted to add some usual featu
 - a flashlight at the side and a light dependent resistor for dimming the display. 
 
 I plan on adding more, but those would be more firmware based rather than hardware and what physical components I would need to add.
-
 ![](https://fabricate.hackclub-assets.com/75f56b2b26c52a735445432ef1ba8ae91261ac22397db46d324a52741b0271d9/image-jpeg/Untitled%20%281%29.jpg)
 
 **Total time spent: 4h**
 
-# December 17, 2026: Picking components and starting the schematics
+# December 17, 2026: Picking components and starting the schematic
+<!-- fabricate:entry 6720 -->
 
 Moving on to components selection was actually fun. My preferred PCB design tool for this project will be EasyEDA because I find their JLCPCB integration to be convenient for me.
 
@@ -43,3 +44,31 @@ I've so far completed both schematics:
 ![](https://fabricate.hackclub-assets.com/7ec6483222bd5310ca308522ca83e23e4d2d85208f6c22cf825d5cbc56aaf584/image-png/image.png)
 
 **Total time spent: 5h 30m**
+
+# December 18, 2026: Finished the schematic!!!
+<!-- fabricate:entry 6864 -->
+
+Finally finished the schematic!!!! Took a while with finding the components and then having to find replacements cause some of the components wouldn't work.....sigh. But I am done now. I also realized that I forgot to add the battery sense divider at first, but I added it. 
+
+**Sensors**
+- For motion, I used the LIS2DH12 accelerometer. It wakes the watch when I raise my wrist and can detect taps/steps if I so wish to add. 
+- For temperature and humidity, I settled on the AHT20. I initially planned on using the SHT40, but it was out of stock on LCSC, so I had to switch. The AHT20 is still capable enough so I won't complain. 
+- In the flow chart, I mentioned a LDR, but I realized they are rather bulky and most of them are through-hole. So I decided to use the ALS-PT19 light sensor instead. It's much smaller and does basically the same job.
+
+**Display**
+- I really like the colour green so I chose the GS3011CG-G digits. They're 0.30" SMD 7-segment displays in yellow-green.
+- I multiplexed all four digits to share 8 segment lines through 8 330Ω and four 2N7002 MOSFETs switch each digit on in turn. The MCU will cycle through them fast enough that they will look lit at once.
+- To keep on theme with a clock, I added two green LEDs between the hours and minutes. Makes it easier to read as well.
+
+**Outputs**
+- For the vibration motor, I looked at a brushless motor but went back to a brushed coin motor. It's much more simple and handles PWM just fine. 
+- I used a 2835 white LED for the flashlight and it's to be switched by an AO3400A.
+
+Here's the finished schematic:
+
+![](https://fabricate.hackclub-assets.com/a2e975fab0f773c152041aa02105db604a9310098d4b5db351daca2ee94d0a2e/image-png/RCKW1%20schematic.png)
+
+Nect up: PCB Layout
+
+**Total time spent: 6h**
+
