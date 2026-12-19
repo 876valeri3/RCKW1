@@ -78,8 +78,6 @@ Built for [Hack Club Fabricate](https://hackclub.com/).
 | SAMZO PR5L5015-3P-C-H | Magnetic pogo connector (mates with the watch) |
 | USB-C receptacle + 2 × 5.1 kΩ | 5 V input |
 
-The full bill of materials with LCSC part numbers is in [`hardware/BOM`](hardware/).
-
 ---
 
 ## Schematic
