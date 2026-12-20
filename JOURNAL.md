@@ -3,7 +3,7 @@ title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
 description: "A 7-segemnt digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
 created_at: "2026-03-20"
-total_time: "15h 30m"
+total_time: "19h 12m"
 ---
 
 # December 16, 2026: Deciding how the watch works
@@ -71,4 +71,20 @@ Here's the finished schematic:
 Nect up: PCB Layout
 
 **Total time spent: 6h**
+
+# December 19, 2026: Finished component layout for routing
+<!-- fabricate:entry 7032 -->
+
+Started PCB layout and finished placing the components. I made the board circular at 40mm and I'm going ot be using 4 layers. Top and bottom layer for signals, an inner GND plane and a second inner layer for 3V3 and VBAT pours plus other signals. Board height will be 1.0mm to keep the watch thin. 
+
+
+![](https://fabricate.hackclub-assets.com/3585814d183aec64c78c46ed9788f29ac114fab72c0258b22b3eb728f9d2acb3/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/4bb5fd84ecd3b0ccc660bc718d0149fcdddc3d770961e3670bdacf06ccf07b88/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/68d13abf9e9da3bd8bf65018533410fc9b9756eda74f937eaa3d22d1c08a1594/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/46e1718b2f9b15eccbc69f70ff3616041ae5036d50e012ee57694d961ec60808/image-png/image.png)
+
+**Total time spent: 3h 42m**
 
