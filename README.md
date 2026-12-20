@@ -8,6 +8,8 @@ Built for [Hack Club Fabricate](https://hackclub.com/).
 
 ![RCKW1 block diagram](images/doc/block-diagram-v2.jpeg)
 
+and the images still won't load.....
+
 ---
 
 ## Features
