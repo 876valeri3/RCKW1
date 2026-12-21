@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="images/doc/banner.png" width="100%">
+  <img src="images/doc/RCKW1 banner.png" width="100%">
   <h1>RCKW1</h1>
   <h4>A rechargeable 7-segment digital watch powered by an ATmega4808 microcontroller featuring an accelerometer, temperature/humidity sensor and more</h4>
   
@@ -25,29 +25,29 @@ I really love watches and for a while, I wanted to make my own watch. Though I'm
 
 ### Watch
 The watch features a 4-layer, 1.0mm board.
-<img src="images/doc/Watch-Schematic.png">
+<img src="images/doc/Watch Schematic.png">
 
 ### PCB
 <table>
 <tr>
-<td><img src="images/pcb/Watch-top-layer.png"><br><b>Top</b> (signal)</td>
-<td><img src="images/pcb/Watch-gnd-layer.png"><br><b>Inner 1</b> (GND)</td>
+<td><img src="images/pcb/Watch top layer.png"><br><b>Top</b> (signal)</td>
+<td><img src="images/pcb/Watch gnd layer.png"><br><b>Inner 1</b> (GND)</td>
 </tr>
 <tr>
-<td><img src="images/pcb/Watch-power-layer.png"><br><b>Inner 2</b> (power)</td>
-<td><img src="images/pcb/Watch-bottom-layer.png"><br><b>Bottom</b> (signal)</td>
+<td><img src="images/pcb/Watch power layer.png"><br><b>Inner 2</b> (power)</td>
+<td><img src="images/pcb/Watch bottom layer.png"><br><b>Bottom</b> (signal)</td>
 </tr>
 </table>
 
 ### Dock
 The dock features a 2-layer, 1.6mm board.
-<img src="images/doc/Dock-Schematic.png">
+<img src="images/doc/Dock Schematic.png">
 
 ### PCB
 <table>
 <tr>
-<td><img src="images/pcb/Dock-top-layer.png"><br><b>Top</b> (signal/GND)</td>
-<td><img src="images/pcb/Dock-bottom-layer.png"><br><b>Bottom</b> (signal/GND)</td>
+<td><img src="images/pcb/Dock top layer.png"><br><b>Top</b> (signal/GND)</td>
+<td><img src="images/pcb/Dock bottom layer.png"><br><b>Bottom</b> (signal/GND)</td>
 </tr>
 </table>
 
