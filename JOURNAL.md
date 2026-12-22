@@ -3,7 +3,7 @@ title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
 description: "A 7-segemnt digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
 created_at: "2026-03-20"
-total_time: "30h 12m"
+total_time: "31h 12m"
 ---
 
 # December 16, 2026: Deciding how the watch works
@@ -139,7 +139,8 @@ Onto the dock. I could have just used a simple 3 pin pogo wire as a charger.....
 
 ![](https://fabricate.hackclub-assets.com/29e813567ba73c6c1c65be78386fe89031579f48586d69e3cec37448706ce6de/image-png/Screenshot%202026-12-20%20165341.png)
 
-![](https://fabricate.hackclub-assets.com/b8e2783d4ff4944a8c4a180dbc262ae82a95f522d34a227f8be6bc22aeef9703/image-png/Screenshot%202026-12-20%20165358.png)
+![](https://fabricate.hackclub-assets.com/109f4b17acef607dba86ed7d4c7dd33ff2467d40a28a64f841b0f50466165f28/image-png/image.png)
+
 
 While building the dock, I was trying to figure out a way to show that the watch was in a state of charging and realized it made more sense to put that feature on the watch, so I made more amendments to the watch's board and added a voltage divider circuit with Vout connected to my last spare MCU pin to read and show if the watch is being charged. Had to reroute some parts of the board, but it wasn't bad.
 > Finished schematic
@@ -174,3 +175,34 @@ I finally decided which battery size I was gonna use as well. The toss up was be
 ![](https://fabricate.hackclub-assets.com/e5a29bf45d1e052031ed692d2ac467a40e066e927e4ae2714b12d8ca8dae0352/image-png/Screenshot%202026-12-20%20201753.png)
 
 **Total time spent: 4h 30m**
+
+# December 21, 2026: Battery Revision
+<!-- fabricate:entry 7332 -->
+
+Previously, I settled on using a 502020 package size for the battery. However, after some pondering, I realized I made an error with measurements for the battery. I had 35mm x 25mm when it should've been 25mm x 20mm when I mentioned the size of the 352025 battery. And doing some comparisons, the 502020 package's thickness far exceeded a range suitable for the pogo connectors. Looking at the PCB-Battery 3D images, you can clearly see that the charging pins do not make contact that much with those on the dock. The distance between the pogo connector and battery is around 0.95mm on the 352025 package and 2.45mm for the 502020 package. What does that mean? Well, the battery's extrusion will hinder the watch's pogo pins from getting any contact from the dock if the dock's pogo pins stick out approximately 1mm.
+> Corrected battery dimensions
+![](https://fabricate.hackclub-assets.com/f8107c108d64241d5352d315a5181144f95adb2e4f955b19a2a000e7e0656673/image-png/image.png)
+> 352025 package
+![](https://fabricate.hackclub-assets.com/170ae11a94c915edc681e32636ee7926c13303882d236ef39eff9b323a0ed119/image-png/image.png)
+> 502020 package
+![](https://fabricate.hackclub-assets.com/287525c692bb6ea3071a1d78a44ae03641160b5bcd6c58c0f2791f4762e6e109/image-png/image.png)
+> 352025 on the dock
+![](https://fabricate.hackclub-assets.com/558c73c9549a229570d807d90fb80d0befdd64865fca1cf37785403bdec253ba/image-png/image.png)
+> 502020 on the dock
+![](https://fabricate.hackclub-assets.com/9b65e67cd9de8156fe4c6dd2e76f3190b1e94ec6c337e560e8443d917e2c823c/image-png/image.png)
+
+
+I'm also contemplating whether or not I should put the dock's pogo connector on the bottom layer. It would allow more room for the battery's thickness and the watch's case. 
+> 352025 on the dock
+![](https://fabricate.hackclub-assets.com/4529ba65bfc2b54172733431ed05a2af83f18c2331618b16f8424553dc623b38/image-png/image.png)
+> 502020 on the dock
+![](https://fabricate.hackclub-assets.com/87950d217136810ef9b7810da3a404db82e7dbbc67ae74edac3f36632bd7fcb0/image-png/image.png)
+
+That being said, I'm going back to the 352025 package for the battery.
+
+Errors, learning, fixing.......
+
+**Total time spent: 1h**
+
+**Total time spent: 1h**
+
