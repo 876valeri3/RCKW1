@@ -30,12 +30,12 @@ The watch features a 4-layer, 1.0mm board.
 ### PCB
 <table>
 <tr>
-<td><img src="images/pcb/Watch top layer.png"><br><b>Top</b> (signal)</td>
-<td><img src="images/pcb/Watch gnd layer.png"><br><b>Inner 1</b> (GND)</td>
+<td><img src="images/pcb/watch/Watch top layer.png"><br><b>Top</b> (signal)</td>
+<td><img src="images/pcb/watch/Watch gnd layer.png"><br><b>Inner 1</b> (GND)</td>
 </tr>
 <tr>
-<td><img src="images/pcb/Watch power layer.png"><br><b>Inner 2</b> (power)</td>
-<td><img src="images/pcb/Watch bottom layer.png"><br><b>Bottom</b> (signal)</td>
+<td><img src="images/pcb/watch/Watch power layer.png"><br><b>Inner 2</b> (power)</td>
+<td><img src="images/pcb/watch/Watch bottom layer.png"><br><b>Bottom</b> (signal)</td>
 </tr>
 </table>
 
@@ -46,8 +46,8 @@ The dock features a 2-layer, 1.6mm board.
 ### PCB
 <table>
 <tr>
-<td><img src="images/pcb/Dock top layer.png"><br><b>Top</b> (signal/GND)</td>
-<td><img src="images/pcb/Dock bottom layer.png"><br><b>Bottom</b> (signal/GND)</td>
+<td><img src="images/pcb/dock/Dock top layer.png"><br><b>Top</b> (signal/GND)</td>
+<td><img src="images/pcb/dock/Dock bottom layer.png"><br><b>Bottom</b> (signal/GND)</td>
 </tr>
 </table>
 
