@@ -3,7 +3,7 @@ title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
 description: "A 7-segemnt digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
 created_at: "2026-03-20"
-total_time: "31h 12m"
+total_time: "34h 42m"
 ---
 
 # December 16, 2026: Deciding how the watch works
@@ -136,9 +136,7 @@ Thankfully, it wasn't anything much. I had changed the trace widths for the diff
 
 Onto the dock. I could have just used a simple 3 pin pogo wire as a charger.....but, no. The dock isn't only for charging, but it would be the programming station. I have a USB-C connector connected to a CH340C USB to serial converter, so I'm able to program the watch if it's resting on the dock. It also had ESD protection and the same 3.3V LDO regulator that the watch uses. Routing wasn't half bad, mostly the data lines causing the most problems, but for the most part it was easy.  Here is the finished product:
 ![](https://fabricate.hackclub-assets.com/7be414449127df14b0e9e22d4012b75f5fd4a46b5f6810521ad21145bd5326cb/image-png/SCH_Schematic2_1-P1_2026-12-20.png)
-
-![](https://fabricate.hackclub-assets.com/29e813567ba73c6c1c65be78386fe89031579f48586d69e3cec37448706ce6de/image-png/Screenshot%202026-12-20%20165341.png)
-
+![](https://fabricate.hackclub-assets.com/820d51c33263cfe55b861f071df3320b410bfaa36561e1e4c049663abddcec99/image-png/Screenshot%202026-12-20%20170002.png)
 ![](https://fabricate.hackclub-assets.com/109f4b17acef607dba86ed7d4c7dd33ff2467d40a28a64f841b0f50466165f28/image-png/image.png)
 
 
@@ -205,4 +203,52 @@ Errors, learning, fixing.......
 **Total time spent: 1h**
 
 **Total time spent: 1h**
+
+# December 23, 2026: More (and hopefully final) PCB changes
+<!-- fabricate:entry 7534 -->
+
+I felt like I should've done this a long time ago, but I checked the PCB and assembly price on JLCPCB for the watch. I think the assembly was on 5, but the price was still around the same at 2. And......$233.55 without shipping🫠.
+> Quote from the 20th
+![](https://fabricate.hackclub-assets.com/91a8b677bf93aef67e98797ff8d7f43ac70bffa6009f348ae17c6da6ce71a1cb/image-png/Screenshot%202026-12-20%20180657.png)
+Obviously some changes had to be made. I decided the best step is to assemble the bottom only and I do the top. I also didn't realize that putting the soldermask at black for a 4 layer board forced a standard assembly over economic, so unfortunately, I can only get green soldermask. I also removed some extended passive components and changed them to basic. I also removed the pogo ocnnector from assembly since I can hand solder it. Those changes brought the board down to $61.15 without shipping:
+![](https://fabricate.hackclub-assets.com/818143656bfc24fe1fef5fc6420dd9a96b031c1f5f33172e7f0487d273d3ce2b/image-png/image.png)
+The LIS2DH12TR was standard assembly only, so I changed it to the LIS3DHTR since it was supposedly economic AND standard, but.....it was only standard. So around two hours and redoing the schematics and PCB for the same problem. It's also out of stock too on JLCPCB. On the brighter side, it will be a little easier to assemble myself due to the bigger size and thankfully the passive connections were the same, so schematic change wasn't much of a problem.
+> Updated accelerometer schematic
+![](https://fabricate.hackclub-assets.com/ad2cbd99adfd99297dc74ea886047af76d716c0b17a439a2a7daceab2bd51652/image-png/image.png)
+
+Onto other stuff, the SHT20 is back in stock, so I decided to change the AHT20 back to the SHT20. A bit more expensive, but falls under economic assembly unlike the AHT20. 
+> Updated temperature/humidity sensor schematic
+![](https://fabricate.hackclub-assets.com/a4e4186bf302c5b85e2c3f469200d2bca0ef42e0d8beb155d1db47d3b9559811/image-png/image.png)
+
+Since I updated the schematics and the components didn't have the same pinouts, I had to reroute that part of the PCB.
+![](https://fabricate.hackclub-assets.com/1f08d039a621c54b349e0b46a05f9eb8b1931ac00e4b6f38d9c07118dacf0ca2/image-png/Screenshot%202026-12-22%20191013.png)
+Had a bit of trouble with this capacitor:
+![](https://fabricate.hackclub-assets.com/6d30d6f5b09843243fcdefd2c91231717294214c98b7cb9313a7c46e0fa9503b/image-png/Screenshot%202026-12-22%20192518.png)
+I couldn't really find anywhere to put the GND via, but with a little magic and reshuffling, I made it work:
+![](https://fabricate.hackclub-assets.com/9a0a5c5240a5027f52e9b706cc429ab3251beb2a99806aefd23b0bb4ef544b59/image-png/Screenshot%202026-12-22%20192751.png)
+After a bit of struggle moving vias to reasonable areas and finding spaces for GND/+3V3 vias, I managed to reroute the PCB. 
+![](https://fabricate.hackclub-assets.com/765d46490a6c190f024f21c5ca1112d33d80d14be81393df0394641579299055/image-png/image.png)
+
+Edit: If I don't get the SHT20 assembled on the PCB, I could get the boards for $46.47. I could get the back assembled minus the sensors and ue a hot plate for those. Then solder the top components. Sounds sensible.
+![](https://fabricate.hackclub-assets.com/067f7d2d9df8da950112a3fa476b5bf297f4841bc65a98e8058b3ac21b6e01a6/image-png/image.png)
+
+**Total time spent: 3h**
+
+# December 23, 2026 (entry 2): "FINAL" PCB changes
+<!-- fabricate:entry 7547 -->
+
+Rotated the pogo pin connector 180°. The original one didn't have the N-S poles opposite to the watch. Rerouted the board and got zero errors.
+> Rerouted board
+![](https://fabricate.hackclub-assets.com/471da4c1081ebe89479c4455bac61560f52e1fbadeeb02bc8cedd08bb98315b5/image-png/image.png)
+> DRC check
+![](https://fabricate.hackclub-assets.com/b2eef7f9b5dfd05dabe0cba90c83e26a16507c0cc3d0b66330b94d504b299c1e/image-png/image.png)
+
+Checked the assembly cost for the PCB and......not bad. Ticked off the pogo connector because I'm gonna solder it myself. I also checked the BOM and saw some passive extended components (R4 and C2), so I changed those to basic parts. 
+> Original quote
+![](https://fabricate.hackclub-assets.com/0b30132c347a6c404aa3eedd9e9bb367b6e21de546bd52d92991b289e0d75ad1/image-png/Screenshot%202026-12-23%20141849.png)
+> Quote after changing the components
+![](https://fabricate.hackclub-assets.com/b7fa7c35944a4205da2d027d55d4123857d4102253cccccc3c5922ec305037be/image-png/Screenshot%202026-12-23%20142905.png)
+Can you believe that changing two components cause a price decrease of around $7....
+
+**Total time spent: 30m**
 
