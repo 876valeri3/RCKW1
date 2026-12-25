@@ -3,7 +3,7 @@ title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
 description: "A 7-segemnt digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
 created_at: "2026-03-20"
-total_time: "34h 42m"
+total_time: "37h 42m"
 ---
 
 # December 16, 2026: Deciding how the watch works
@@ -251,4 +251,47 @@ Checked the assembly cost for the PCB and......not bad. Ticked off the pogo conn
 Can you believe that changing two components cause a price decrease of around $7....
 
 **Total time spent: 30m**
+
+# December 24, 2026: Did the 3D model of the dock's enclosure
+<!-- fabricate:entry 7722 -->
+
+Imported the PCB into Fusion. Side note, along the way I forgot to take screenshots because I started locking in, but thankfully there's the feature timeline. I kinda design on the go rather than have a specfic thing working with. 
+NB It's been a while since I've actually modelled anything, so my modeling might be a bit wonky.
+> Dock 3d model
+![](https://fabricate.hackclub-assets.com/31a613e1d0a906ad6df92ddd6b83aa5f8a7ffe08f8f9bc8fd1e1a21506239453/image-png/image.png)
+
+I started sketching until something felt right. I added a square pocket for some coins or really anything that's heavy. My reasoning is that when the watch is placed on the dock, the magnetic attraction might cause the watch to lift the dock, so the weight will hold it down.
+> 3D case of dock base
+![](https://fabricate.hackclub-assets.com/64416e3f410663ba53da999ae0016dbf1376bf36a906f8b4759630f30b0997bc/image-png/image.png)
+> 3D case of dock base with pcb
+![](https://fabricate.hackclub-assets.com/41eb6e0367b4187cbfce61564e3f2bbdfae73d2a6588beb6fc5ba19891f88af4/image-png/image.png)
+
+Added some rubber feet to prevent movement and sliding.
+![](https://fabricate.hackclub-assets.com/b9aba608cd97f7614b124296d43826bdaeee9dadbab6e49cf5e111596e09691a/image-png/image.png)
+
+Onto the cover. Added a cut out for the pogo connector. Sits about 1.85 mm off the case. The slots at the top are mostly for aesthetics than functionality. 
+![](https://fabricate.hackclub-assets.com/d8a5f6a833011ebac54cdf4fe605db60bb1f2074a83d2346930ad3a1b445984f/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/632a588fd45dc236339283f4a0093ccfdc8403efad027aed421d0285dca90bae/image-png/image.png)
+
+I added a little slot cut out for the PCB's LED. I didn't make it thin because the black filament won't allow light through easily, so cutting it out was easiest. Maybe I might add a clear film or plastic over the slot so it's not fully exposed. 
+![](https://fabricate.hackclub-assets.com/f3c86b02006329a42b9361f667691ba1457e8d6fa140e5d838e9438894dbe313/image-png/image.png)
+
+And to the final design for the enclosure
+![](https://fabricate.hackclub-assets.com/711639df7e1e978700014891e2e0dbf3eb3f8d72a716cdf03e395901333330b1/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/7bd5b0dc5e53d8e25350b3b6b895bfca94a9fc75a19cd9b9e5a990d2fa05f320/image-png/image.png)
+
+The enclosure had some errors and the images above are corrected. 
+For one, the model collided with the PCB and I couldn't see it, but a simple section analysis and interference analysis showed it. I did correct it to some degree because my cutout still wasn't enough. As you can see, the capacitor at the front collided with the enclosure, so I had to fix that. 
+![](https://fabricate.hackclub-assets.com/a56acb6c5d28be73625100838e797f18b667f4dd6241d75844233fc2fe1f4a80/image-png/Screenshot%202026-12-23%20215711.png)
+> Corrected 3d model
+![](https://fabricate.hackclub-assets.com/8ece43c1683a0682236e56c9080b9754343c32ae406a69fbc0b0cf935e75132c/image-png/image.png)
+
+Some other issues I fixed:
+1. I had the screw holes at Ø2.04.  I actually forgot that holes actually need something to screw into. I eventually changed them to Ø1.72.
+2. I had to lengthen the pogo slot because what I originally had didn't account for the flange on the connector.
+3. I forgot to chamfer the square coin pocket, so the edges were interfering with the edge of the cover.
+4. I had the USB opening height at 6.85 mm, but changed it to 7.5 mm to accomodate thicker plugs.
+
+**Total time spent: 3h**
 
