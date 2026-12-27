@@ -1,0 +1,50 @@
+﻿Designator,Quantity,Part,Manufacturer Part,Manufacturer,LCSC Part,Unit Price (USD),Line Total (USD),Link
+"C1,C3",2,4.7uF,CL21A475KAQNNNE,SAMSUNG,C1779,0.0194,0.0388,https://www.lcsc.com/product-detail/C1779.html
+"C2,C4",2,1uF,CL10A105KB8NNNC,SAMSUNG,C15849,0.0087,0.0174,https://www.lcsc.com/product-detail/C15849.html
+"C5,C8",2,10uF,CL21A106KAYNNNE,SAMSUNG,C15850,0.022,0.044,https://www.lcsc.com/product-detail/C15850.html
+"C6,C7,C9,C12,C13,C14,C15",7,100nF,CC0603KRX7R9BB104,YAGEO,C14663,0.0044,0.0308,https://www.lcsc.com/product-detail/C14663.html
+"C10,C11",2,18pF,CL10C180JB8NNNC,SAMSUNG,C1647,0.0126,0.0252,https://www.lcsc.com/product-detail/C1647.html
+CN1,1,SM02B-SRSS-TB(LF)(SN),SM02B-SRSS-TB(LF)(SN),JST,C160402,0.1257,0.1257,https://www.lcsc.com/product-detail/C160402.html
+CN2,1,PR5L4015-3P-C-F,PR5L4015-3P-C-F,SAMZO,C41361290,1.0662,1.0662,https://www.lcsc.com/product-detail/C41361290.html
+D1,1,SMF5.0A,SMF5.0A,JSMSEMI,C2857263,0.0183,0.0183,https://www.lcsc.com/product-detail/C2857263.html
+D2,1,B5819W SL,B5819W SL,CJ,C8598,0.0235,0.0235,https://www.lcsc.com/product-detail/C8598.html
+D3,1,KT-0603R,KT-0603R,KENTO,C2286,0.0076,0.0076,https://www.lcsc.com/product-detail/C2286.html
+D4,1,1N4148W,1N4148W,ST,C81598,0.0122,0.0122,https://www.lcsc.com/product-detail/C81598.html
+LED1,1,XL-2835UWC-02,XL-2835UWC-02,XINGLIGHT,C2843876,0.0115,0.0115,https://www.lcsc.com/product-detail/C2843876.html
+"LED2,LED3,LED4,LED5",4,GS3011CG-G,GS3011CG-G,Guangcai Display,C22462658,0.5356,2.1424,https://www.lcsc.com/product-detail/C22462658.html
+"LED6,LED7",2,KT-0603YG,KT-0603YG,KENTO,C2289,0.0106,0.0212,https://www.lcsc.com/product-detail/C2289.html
+MOT1,1,LCM1027A2445F,LCM1027A2445F,LEADER,C2759984,0.5665,0.5665,https://www.lcsc.com/product-detail/C2759984.html
+Q1,1,FS8205A,FS8205A,TECH PUBLIC,C2830320,0.0497,0.0497,https://www.lcsc.com/product-detail/C2830320.html
+"Q2,Q3",2,AO3400A,AO3400A,AOS,C20917,0.078,0.156,https://www.lcsc.com/product-detail/C20917.html
+"Q4,Q5,Q6,Q7",4,2N7002,2N7002,CJ,C8545,0.0153,0.0612,https://www.lcsc.com/product-detail/C8545.html
+"R1,R5",2,1kΩ,0603WAF1001T5E,UNI-ROYAL,C21190,0.0015,0.003,https://www.lcsc.com/product-detail/C21190.html
+R2,1,20kΩ,0603WAF2002T5E,UNI-ROYAL,C4184,0.0016,0.0016,https://www.lcsc.com/product-detail/C4184.html
+R3,1,100Ω,0603WAF1000T5E,UNI-ROYAL,C22775,0.0016,0.0016,https://www.lcsc.com/product-detail/C22775.html
+"R4,R13,R18",3,100kΩ,0603WAF1003T5E,UNI-ROYAL,C25803,0.002,0.006,https://www.lcsc.com/product-detail/C25803.html
+"R6,R7",2,1MΩ,0603WAF1004T5E,UNI-ROYAL,C22935,0.0015,0.003,https://www.lcsc.com/product-detail/C22935.html
+R8,1,150kΩ,0603WAF1503T5E,UNI-ROYAL,C22807,0.0015,0.0015,https://www.lcsc.com/product-detail/C22807.html
+"R9,R10",2,10kΩ,0603WAF1002T5E,UNI-ROYAL,C25804,0.0017,0.0034,https://www.lcsc.com/product-detail/C25804.html
+R11,1,ALS-PT19-315C/L177/TR8,ALS-PT19-315C/L177/TR8,EVERLIGHT,C146233,0.1102,0.1102,https://www.lcsc.com/product-detail/C146233.html
+R12,1,10kΩ,0603WAF1002T5E,UNI-ROYAL,C25804,0.0017,0.0017,https://www.lcsc.com/product-detail/C25804.html
+R14,1,22Ω,0603WAF220JT5E,UNI-ROYAL,C23345,0.0014,0.0014,https://www.lcsc.com/product-detail/C23345.html
+"R15,R16,R17,R19,R20,R21,R22,R23",8,330Ω,0603WAF3300T5E,UNI-ROYAL,C23138,0.0014,0.0112,https://www.lcsc.com/product-detail/C23138.html
+"R24,R25",2,1kΩ,0603WAF1001T5E,UNI-ROYAL,C21190,0.0015,0.003,https://www.lcsc.com/product-detail/C21190.html
+"R26,R27,R28,R29",4,100kΩ,0603WAF1003T5E,UNI-ROYAL,C25803,0.002,0.008,https://www.lcsc.com/product-detail/C25803.html
+"SW1,SW2",2,TS36CA-0.6 250gf 031,TS36CA-0.6 250gf 031,SHOU HAN,C2906288,0.0271,0.0542,https://www.lcsc.com/product-detail/C2906288.html
+U1,1,MCP73831T-2ACI/OT,MCP73831T-2ACI/OT,MICROCHIP,C424093,0.7602,0.7602,https://www.lcsc.com/product-detail/C424093.html
+U2,1,RT9080-33GJ5,RT9080-33GJ5,RICHTEK,C841192,0.1176,0.1176,https://www.lcsc.com/product-detail/C841192.html
+U3,1,ATMEGA4808-AU,ATMEGA4808-AU,MICROCHIP,C1340159,3.428,3.428,https://www.lcsc.com/product-detail/C1340159.html
+U4,1,DW01A,DW01A,Slkor,C42380662,0.0207,0.0207,https://www.lcsc.com/product-detail/C42380662.html
+U5,1,LIS3DHTR,LIS3DHTR,ST,C15134,2.1991,2.1991,https://www.lcsc.com/product-detail/C15134.html
+U6,1,SHT20-TR-1.5KS,SHT20-TR-1.5KS,Sensirion,C53865,5.7361,5.7361,https://www.lcsc.com/product-detail/C53865.html
+X1,1,32.768kHz,Q13FC13500004,EPSON,C32346,0.1478,0.1478,https://www.lcsc.com/product-detail/C32346.html
+,,Electronic parts subtotal,,,,,17.04,
+,,LiPo battery 352025 (3.5 x 20 x 25 mm),,,,FILL IN,FILL IN,FILL IN
+,,Crystal (clear cover),,,,FILL IN,FILL IN,FILL IN
+,,NATO strap,,,,FILL IN,FILL IN,FILL IN
+,,Spring bars,,,,FILL IN,FILL IN,FILL IN
+,,Case screws,,,,FILL IN,FILL IN,FILL IN
+,,3D-printed case (filament),,,,FILL IN,FILL IN,FILL IN
+,,PCB + assembly (JLCPCB quote),,,,FILL IN,FILL IN,FILL IN
+,,Shipping,,,,FILL IN,FILL IN,
+,,TOTAL (including shipping),,,,,FILL IN,

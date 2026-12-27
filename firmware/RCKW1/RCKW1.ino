@@ -1,26 +1,26 @@
-const int segments[] = {PIN_PD0, PIN_PD1, PIN_PD2, PIN_PD3, PIN_PD4, PIN_PD5, PIN_PD6};
-const int digits[] = {PIN_PC0, PIN_PC1, PIN_PC2, PIN_PC3};
+const int segments[] = { PIN_PD0, PIN_PD1, PIN_PD2, PIN_PD3, PIN_PD4, PIN_PD5, PIN_PD6 };
+const int digits[] = { PIN_PC0, PIN_PC1, PIN_PC2, PIN_PC3 };
 const int button1 = PIN_PA6;
 const int button2 = PIN_PA7;
 const int flashlight = PIN_PA1;
 
 bool held1 = false;
 bool held2 = false;
-bool lightOn= false;
+bool lightOn = false;
 
-int shown[] = {1, 2, 3, 4};
+int shown[] = { 1, 2, 3, 4 };
 
 const byte numbers[10][7] = {
-  {1, 1, 1, 1, 1, 1, 0},
-  {0, 1, 1, 0, 0, 0, 0},
-  {1, 1, 0, 1, 1, 0, 1},
-  {1, 1, 1, 1, 0, 0, 1},
-  {0, 1, 1, 0, 0, 1, 1},
-  {1, 0, 1, 1, 0, 1, 1},
-  {1, 0, 1, 1, 1, 1, 1},
-  {1, 1, 1, 0, 0, 0, 0},
-  {1, 1, 1, 1, 1, 1, 1},
-  {1, 1, 1, 1, 0, 1, 1},
+  { 1, 1, 1, 1, 1, 1, 0 },
+  { 0, 1, 1, 0, 0, 0, 0 },
+  { 1, 1, 0, 1, 1, 0, 1 },
+  { 1, 1, 1, 1, 0, 0, 1 },
+  { 0, 1, 1, 0, 0, 1, 1 },
+  { 1, 0, 1, 1, 0, 1, 1 },
+  { 1, 0, 1, 1, 1, 1, 1 },
+  { 1, 1, 1, 0, 0, 0, 0 },
+  { 1, 1, 1, 1, 1, 1, 1 },
+  { 1, 1, 1, 1, 0, 1, 1 },
 };
 
 void showNumber(int n) {
@@ -100,11 +100,11 @@ void buttonStatus() {
 
 void setup() {
   for (int i = 0; i < 7; i++) {
-   pinMode(segments[i], OUTPUT);
-   digitalWrite(segments[i], HIGH);
+    pinMode(segments[i], OUTPUT);
+    digitalWrite(segments[i], HIGH);
   }
 
-  for(int i = 0; i < 4; i++) {
+  for (int i = 0; i < 4; i++) {
     pinMode(digits[i], OUTPUT);
     digitalWrite(digits[i], LOW);
   }
@@ -113,9 +113,12 @@ void setup() {
   pinMode(button2, INPUT_PULLUP);
   pinMode(flashlight, OUTPUT);
 
-updateShown();
+  pinMode(PIN_PA4, OUTPUT);
+  digitalWrite(PIN_PA4, HIGH);
 
-startClock();
+  updateShown();
+
+  startClock();
 }
 
 
@@ -125,7 +128,7 @@ void loop() {
     addSecond();
   }
 
-  for(int d = 0; d < 4; d++) {
+  for (int d = 0; d < 4; d++) {
     showNumber(shown[d]);
     digitalWrite(digits[d], HIGH);
     delay(2);
@@ -133,5 +136,4 @@ void loop() {
   }
 
   buttonStatus();
-
 }
