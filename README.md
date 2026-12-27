@@ -15,7 +15,8 @@ I really love watches and for a while, I wanted to make my own watch. Though I'm
 
 ## Key Features
 - Four green 7-segment LED digits
-- A visibility light run by a light sensor
+- A light sensor that dims the display when needed
+- A temperature/humidity sensor
 - Magnetic pogo charging
 - A custom dock that can charge and program the watch over one USB-C cable
 - A wrist-raise wake feature, by the accelerometer, that turns the display on
@@ -51,18 +52,22 @@ The dock features a 2-layer, 1.6mm board.
 </tr>
 </table>
 
-## 3D Models
-> [!NOTE]
-> Pending
+## 3D Models and Enclosures
+Only the dock's case has been finished so far. On the base, there's a coin pocket to add some weight when the watch is connecting to the dock so that the magnetic attraction doesn't cause the dock to lift. 
+<table>
+<tr>
+<td><img src="images/pcb/dock/dock 3d view.png"><br><b>Front View</b> (showing pogo connector)</td>
+<td><img src="images/pcb/dock/dock 3d view 1.png"><br><b>Back View</b> (showing USB-C connector)</td>
+</tr>
+</table>
 
-## Case
+
 > [!NOTE]
-> The case is still in progress.
+> The watch's enclosure is pending.
 
 ## Firmware
-> [!NOTE]
-> The firmware is still in progress.
+Version 1 of the firmware is complete. It has not yet been tested on the board. I most definitely plan to add more as I still haven't accounted for the temperature/humidity sensor, the accelerometer, the light sensor and the vibration motor. I mostly just needed something simple to test the digits and the timekeeping aspect of the watch. I included the buttons and the flashlight for testing, because those were fairly simple. For the buttons, pressing button 1 adds an hour and pressing button 2 adds a minute. Pressing both will turn on/off the flashlight. 
 
 ## AI Disclosure
-Claude was used for the initial README draft, part selection/verification, schematic debugging/review, PCB verification and layout advice. The schematics, component placement, routing, journal and current README are all my work. 
+Claude was used for the initial README draft (just as a page filler), part selection/verification, schematic debugging/review, PCB verification and layout advice, firmware assistance (crystal setup and basic coding tutorial) and BOM link addition. The schematics, component placement, routing, journal, current README and the dock's 3D design are all my work. 
 
