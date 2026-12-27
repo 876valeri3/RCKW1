@@ -24,14 +24,51 @@ void showNumber(int n) {
 
 int hours = 12;
 int minutes = 34;
+int seconds = 0;
 
 void updateShown() {
   shown[0] = hours / 10;
   shown[1] = hours % 10;
   shown[2] = minutes / 10;
   shown[3] = minutes % 10;
-
 }
+
+void addSecond() {
+  seconds++;
+
+  if (seconds == 60) {
+    seconds = 0;
+    minutes++;
+  }
+
+  if (minutes == 60) {
+    minutes = 0;
+    hours++;
+  }
+
+  if (hours == 24) {
+    hours = 0;
+  }
+
+  updateShown();
+}
+
+volatile bool tick = false;
+
+ISR(RTC_PIT_vect) {
+  RTC.PITINTFLAGS = RTC_PI_bm;
+  tick = true;
+}
+
+void startClock() {
+  _PROTECTED_WRITE(CLKCTRL.XOSC32KCTRLA, CLKCTRL_ENABLE_bm);
+  while (RTC.STATUS > 0) {}
+  RTC.CLKSEL = RTC_CLKSEL_TOSC32K_gc;
+  RTC.PITINTCTRL = RTC_PI_bm;
+  while (RTC.PITSTATUS > 0) {}
+  RTC.PITCTRLA = RTC_PERIOD_CYC32768_gc | RTC_PITEN_bm;
+}
+
 void setup() {
   for (int i = 0; i < 7; i++) {
    pinMode(segments[i], OUTPUT);
@@ -44,8 +81,17 @@ void setup() {
   }
 
 updateShown();
+
+startClock();
 }
+
+
 void loop() {
+  if (tick) {
+    tick = false;
+    addSecond();
+  }
+
   for(int d = 0; d < 4; d++) {
     showNumber(shown[d]);
     digitalWrite(digits[d], HIGH);
