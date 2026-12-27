@@ -1,7 +1,14 @@
 const int segments[] = {PIN_PD0, PIN_PD1, PIN_PD2, PIN_PD3, PIN_PD4, PIN_PD5, PIN_PD6};
 const int digits[] = {PIN_PC0, PIN_PC1, PIN_PC2, PIN_PC3};
-int shown[] = {1, 2, 3, 4};
+const int button1 = PIN_PA6;
+const int button2 = PIN_PA7;
+const int flashlight = PIN_PA1;
 
+bool held1 = false;
+bool held2 = false;
+bool lightOn= false;
+
+int shown[] = {1, 2, 3, 4};
 
 const byte numbers[10][7] = {
   {1, 1, 1, 1, 1, 1, 0},
@@ -69,6 +76,28 @@ void startClock() {
   RTC.PITCTRLA = RTC_PERIOD_CYC32768_gc | RTC_PITEN_bm;
 }
 
+void buttonStatus() {
+  bool down1 = digitalRead(button1) == LOW;
+  bool down2 = digitalRead(button2) == LOW;
+
+  if (down1) held1 = true;
+  if (down2) held2 = true;
+
+  if (!down1 && !down2) {
+    if (held1 && held2) {
+      lightOn = !lightOn;
+      digitalWrite(flashlight, lightOn);
+    } else if (held1) {
+      hours = (hours + 1) % 24;
+    } else if (held2) {
+      minutes = (minutes + 1) % 60;
+    }
+    held1 = false;
+    held2 = false;
+    updateShown();
+  }
+}
+
 void setup() {
   for (int i = 0; i < 7; i++) {
    pinMode(segments[i], OUTPUT);
@@ -79,6 +108,10 @@ void setup() {
     pinMode(digits[i], OUTPUT);
     digitalWrite(digits[i], LOW);
   }
+
+  pinMode(button1, INPUT_PULLUP);
+  pinMode(button2, INPUT_PULLUP);
+  pinMode(flashlight, OUTPUT);
 
 updateShown();
 
@@ -98,5 +131,7 @@ void loop() {
     delay(2);
     digitalWrite(digits[d], LOW);
   }
+
+  buttonStatus();
 
 }
