@@ -3,7 +3,7 @@ title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
 description: "A 7-segemnt digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
 created_at: "2026-03-20"
-total_time: "37h 42m"
+total_time: "41h 12m"
 ---
 
 # December 16, 2026: Deciding how the watch works
@@ -295,3 +295,41 @@ Some other issues I fixed:
 
 **Total time spent: 3h**
 
+# December 26, 2026: Starting and completing the firmware
+<!-- fabricate:entry 8006 -->
+
+Taking a break from modelling, let's start writing the firmware cause I feel like this will be the hardest part. I'm not usually a fan of coding, because long typing and words can be really annoying, especially if a missing semi-colon can cause the entire code to not compile. But I digress. For the sake of understanding and easy debugging, I used Claude for some tutorials for the code and massive understanding for the crystal timekeeping. 
+
+The ATmega4808 uses MegaCoreX for programming, so I had to add it to Arduino IDE's board manager before I could start.
+> GitHub repo for board
+![](https://fabricate.hackclub-assets.com/77f6cf0599d2075734edd35576ffa2f9f438ef3e2dfc868ed6332c7725ea5446/image-png/image.png)
+
+After getting the link, I added it to the boards manager and voilà. Board is available for when I'm ready to program. 
+![](https://fabricate.hackclub-assets.com/b10147f0f5d8d7322f2e358992eb97b494ea5e3623a1a31921126087661b8145/image-png/Screenshot%202026-12-26%20161427.png)
+![](https://fabricate.hackclub-assets.com/1cd1c9ec2bc3b7f22bebb8574ce9f5f03ddf47f11f931fee92726518bf2837ef/image-png/Screenshot%202026-12-26%20161455.png)
+
+For version 1, I didn't want to do anything too crazy. Just something simple and then I build up on it. That would just be the 7-segment display, timekeeping, the buttons and flashlight. Recall, the digits are wired using multiplexing technique. In a nutshell, multiplexing is combining multiple signals into one mainstream signal. And because all the digits share the same signal, you can't set a specific number for digit 1 and another specific number for digit 2 like ARGB LEDs. So, what I had to do was write the code to turn off all the LEDs, set the segment pattern for digit 1 and enable it. After that, it turns off digit 1 and repeats the process for the other digits. The trick is that it's done so fast that they all look lit all at once and you couldn't tell that they were off.
+For the numbers, I created a table which tells which LED segment needs to be HIGH or LOW to create the number. Each row represents the number and the 1/0 represents the HIGH/LOW states for the segment of said number. For reference, I used the LED's datasheet to help me "draw out" the numbers.
+> 7-segment display datasheet
+![](https://fabricate.hackclub-assets.com/e781a4b6f8fad62f34b3cba9102a83d1c25a3b802e382c777d32302af0c85519/image-png/image.png)
+
+And in the end, we get this:
+`const byte numbers[10][7] = {
+  { 1, 1, 1, 1, 1, 1, 0 },
+  { 0, 1, 1, 0, 0, 0, 0 },
+  { 1, 1, 0, 1, 1, 0, 1 },
+  { 1, 1, 1, 1, 0, 0, 1 },
+  { 0, 1, 1, 0, 0, 1, 1 },
+  { 1, 0, 1, 1, 0, 1, 1 },
+  { 1, 0, 1, 1, 1, 1, 1 },
+  { 1, 1, 1, 0, 0, 0, 0 },
+  { 1, 1, 1, 1, 1, 1, 1 },
+  { 1, 1, 1, 1, 0, 1, 1 },
+};
+`
+> Compiled firmware
+![](https://fabricate.hackclub-assets.com/29efd7b37f96fdd967649cd9d37c6ef56a4472bd21142a68cf6c249f8721fa5e/image-png/image.png)
+
+I made a lot of mistakes since my fingers move faster than my brain, but I managed. Most of them were just typos. One was skipping the number 3 for the byte numbers. I was about 2 seconds away from giving up on the crystal's timekeeping aspect of the firmware, but I survived. When I ran compile and it went through, I never felt as much relief before. EVER. For version 2, I want to focus on the sensors and then the vibration motor.
+
+**Total time spent: 3h 30m**
