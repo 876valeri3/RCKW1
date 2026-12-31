@@ -2,7 +2,7 @@
 title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
 description: "A 7-segment digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
-created_at: "2026-03-16"
+created_at: "2026-12-16"
 total_time: "44h 12m"
 ---
 
