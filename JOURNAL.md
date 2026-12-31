@@ -1,8 +1,8 @@
 ---
 title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
-description: "A 7-segemnt digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
-created_at: "2026-03-20"
+description: "A 7-segment digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
+created_at: "2026-03-16"
 total_time: "44h 12m"
 ---
 
@@ -332,7 +332,7 @@ I made a lot of mistakes since my fingers move faster than my brain, but I manag
 
 **Total time spent: 3h 30m**
 
-# December 31, 2026: I'm back and did the the watch case
+# December 31, 2026: I'm back and did the watch case
 <!-- fabricate:entry 8695 -->
 
 The first one I tried doing was a bit too complicated, especially with my time being so limited now, so I tried again for something simple. I wanted to add a piece specifically to hold the battery and motor. Like an inner frame kind of thing. I also wanted to add a more rugged look. But I was losing time because of other things I had to do, so I just did a redesign to make it much more simple. The first version wasn't saved because I got fed up and closed Fusion. I also plan on keeping this journal short because I have some applications to complete before the end of the day. 
