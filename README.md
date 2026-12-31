@@ -61,9 +61,14 @@ Only the dock's case has been finished so far. On the base, there's a coin pocke
 </tr>
 </table>
 
+Finally finished the case for the watch
+<table>
+<tr>
+<td><img src="images/pcb/watch/watch case front.png"><br><b>Front View</b> (showing pogo connector)</td>
+<td><img src="images/pcb/watch/watch case back.png"><br><b>Back View</b> (showing USB-C connector)</td>
+</tr>
+</table>
 
-> [!NOTE]
-> The watch's enclosure is pending.
 
 ## Firmware
 Version 1 of the firmware is complete. It has not yet been tested on the board. I most definitely plan to add more as I still haven't accounted for the temperature/humidity sensor, the accelerometer, the light sensor and the vibration motor. I mostly just needed something simple to test the digits and the timekeeping aspect of the watch. I included the buttons and the flashlight for testing, because those were fairly simple. For the buttons, pressing button 1 adds an hour and pressing button 2 adds a minute. Pressing both will turn on/off the flashlight. 
