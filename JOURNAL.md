@@ -1,9 +1,9 @@
 ---
 title: "RCKW1: Digital Watch"
 github: "https://github.com/876valeri3/RCKW1"
-description: "A 7-segemnt digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
-created_at: "2026-03-20"
-total_time: "41h 12m"
+description: "A 7-segment digital display watch with auto dimming, wrist-rise wake, vibration motor and more to come."
+created_at: "2026-12-16"
+total_time: "44h 12m"
 ---
 
 # December 16, 2026: Deciding how the watch works
@@ -202,8 +202,6 @@ Errors, learning, fixing.......
 
 **Total time spent: 1h**
 
-**Total time spent: 1h**
-
 # December 23, 2026: More (and hopefully final) PCB changes
 <!-- fabricate:entry 7534 -->
 
@@ -333,3 +331,18 @@ And in the end, we get this:
 I made a lot of mistakes since my fingers move faster than my brain, but I managed. Most of them were just typos. One was skipping the number 3 for the byte numbers. I was about 2 seconds away from giving up on the crystal's timekeeping aspect of the firmware, but I survived. When I ran compile and it went through, I never felt as much relief before. EVER. For version 2, I want to focus on the sensors and then the vibration motor.
 
 **Total time spent: 3h 30m**
+
+# December 31, 2026: I'm back and did the watch case
+<!-- fabricate:entry 8695 -->
+
+The first one I tried doing was a bit too complicated, especially with my time being so limited now, so I tried again for something simple. I wanted to add a piece specifically to hold the battery and motor. Like an inner frame kind of thing. I also wanted to add a more rugged look. But I was losing time because of other things I had to do, so I just did a redesign to make it much more simple. The first version wasn't saved because I got fed up and closed Fusion. I also plan on keeping this journal short because I have some applications to complete before the end of the day. 
+![](https://fabricate.hackclub-assets.com/9ad7ed295c1c01dbce75a0811c15c5278dc70582ebf4fc5b12cfb66a4068d86e/image-png/Screenshot%202026-12-31%20122046.png)
+Fusion was the most annoying part of the design. It started behaving disgusting. Software became laggy and some of the commands weren't working even though they should've, like mirror. I decided to take a break and come back, because it was really irritating. When mirror wasn't working, I kept checking why. There were three options for making the mirror: optimized, identical and adjust. For some reason, only optimized worked. 
+![](https://fabricate.hackclub-assets.com/32ab2bb5edcbf6072e6e98c1606539a85cdb9cc8302389423666b6ec137a14a0/image-png/image.png)
+For the most part, the back of the case should be sturdy enough to hold the components.
+![](https://fabricate.hackclub-assets.com/763308033980aa5677812586d92825317244fbf3d283520d97a35e14420c9663/image-png/Screenshot%202026-12-31%20093019.png)
+The case is mostly just a simple first prototype. It has the basics for a watch: an outer body, face, back and buttons. I do want to start my original idea again with a dial, inner frame, etc. with a rugged aesthetic to it when I find time and school isn't in the way.
+![](https://fabricate.hackclub-assets.com/8a5627aa161750a7d65b54534f9c7c20c2b8949adf7d3a67a3f2b68058bb9461/image-png/image.png)
+I'm content with what I have done. Only hoping for the best onward.
+
+**Total time spent: 3h**
